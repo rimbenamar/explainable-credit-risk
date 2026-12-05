@@ -1,0 +1,22 @@
+{
+  "checking_status": "A12",
+  "duration": 18,
+  "credit_history": "A32",
+  "purpose": "A49",
+  "credit_amount": 1913,
+  "savings": "A64",
+  "employment": "A72",
+  "installment_rate": 3,
+  "personal_status": "A94",
+  "other_debtors": "A101",
+  "residence_since": 3,
+  "property": "A121",
+  "age": 36,
+  "other_installment_plans": "A141",
+  "housing": "A152",
+  "existing_credits": 1,
+  "job": "A173",
+  "dependents": 1,
+  "telephone": "A192",
+  "foreign_worker": "A201"
+}

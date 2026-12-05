@@ -1,0 +1,242 @@
+[
+  {
+    "scenario": "normal",
+    "feature": "checking_status",
+    "psi": 0.03657316341942966,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "duration",
+    "psi": 0.10293965181163861,
+    "status": "watch"
+  },
+  {
+    "scenario": "normal",
+    "feature": "credit_history",
+    "psi": 0.059951661529765846,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "purpose",
+    "psi": 0.05563244425713061,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "credit_amount",
+    "psi": 0.1724955208077156,
+    "status": "watch"
+  },
+  {
+    "scenario": "normal",
+    "feature": "savings",
+    "psi": 0.07741979005663778,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "employment",
+    "psi": 0.09906245956123402,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "installment_rate",
+    "psi": 0.15049274990918138,
+    "status": "watch"
+  },
+  {
+    "scenario": "normal",
+    "feature": "personal_status",
+    "psi": 0.11790244833842989,
+    "status": "watch"
+  },
+  {
+    "scenario": "normal",
+    "feature": "other_debtors",
+    "psi": 0.07594983897376943,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "residence_since",
+    "psi": 0.08029006701255878,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "property",
+    "psi": 0.06935897733423188,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "age",
+    "psi": 0.06284219998102052,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "other_installment_plans",
+    "psi": 0.16041003099262982,
+    "status": "watch"
+  },
+  {
+    "scenario": "normal",
+    "feature": "housing",
+    "psi": 0.05904053435337882,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "existing_credits",
+    "psi": 0.055520198432368974,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "job",
+    "psi": 0.06349059649935603,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "dependents",
+    "psi": 0.06806344211226886,
+    "status": "stable"
+  },
+  {
+    "scenario": "normal",
+    "feature": "telephone",
+    "psi": 0.1575084843711911,
+    "status": "watch"
+  },
+  {
+    "scenario": "normal",
+    "feature": "foreign_worker",
+    "psi": 0.0,
+    "status": "stable"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "checking_status",
+    "psi": 11.18274465257828,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "duration",
+    "psi": 14.924889332464405,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "credit_history",
+    "psi": 4.24337749705438,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "purpose",
+    "psi": 0.5086320984011694,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "credit_amount",
+    "psi": 17.202444276438868,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "savings",
+    "psi": 6.428725999429276,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "employment",
+    "psi": 0.28536276139458433,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "installment_rate",
+    "psi": 4.472944370963905,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "personal_status",
+    "psi": 0.2153745109960937,
+    "status": "watch"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "other_debtors",
+    "psi": 0.2568573563988464,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "residence_since",
+    "psi": 3.0119789748717025,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "property",
+    "psi": 1.9557206211193194,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "age",
+    "psi": 0.1382439955370089,
+    "status": "watch"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "other_installment_plans",
+    "psi": 3.674602420602538,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "housing",
+    "psi": 0.32928460573804,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "existing_credits",
+    "psi": 0.2268451733450292,
+    "status": "watch"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "job",
+    "psi": 5.370691129045124,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "dependents",
+    "psi": 6.689575219964019,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "telephone",
+    "psi": 1.879431679034624,
+    "status": "alert"
+  },
+  {
+    "scenario": "shifted",
+    "feature": "foreign_worker",
+    "psi": 0.0,
+    "status": "stable"
+  }
+]

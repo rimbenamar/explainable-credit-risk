@@ -1,0 +1,50 @@
+{
+  "model_version": "bf92e9211f6046f0beb0038caef3140f",
+  "registry_version": 1,
+  "probability_default": 0.40500521659851074,
+  "prediction": 0,
+  "base_log_odds": -0.8617896437644958,
+  "top_factors": [
+    {
+      "feature": "other_installment_plans",
+      "value": "A141",
+      "shap": 0.482045401353389,
+      "direction": "increase"
+    },
+    {
+      "feature": "savings",
+      "value": "A64",
+      "shap": -0.4558693412691355,
+      "direction": "decrease"
+    },
+    {
+      "feature": "employment",
+      "value": "A72",
+      "shap": 0.287817290663952,
+      "direction": "increase"
+    }
+  ],
+  "all_contributions": {
+    "other_installment_plans": 0.482045401353389,
+    "savings": -0.4558693412691355,
+    "employment": 0.287817290663952,
+    "telephone": -0.24293679744005203,
+    "duration": 0.2142484337091446,
+    "personal_status": 0.13655828475020826,
+    "credit_history": 0.10196558875031769,
+    "checking_status": 0.08750474592670798,
+    "property": -0.057560582645237446,
+    "age": -0.050958748906850815,
+    "housing": -0.04815114755183458,
+    "residence_since": 0.03342406824231148,
+    "installment_rate": 0.028943737968802452,
+    "purpose": 0.02071010327199474,
+    "dependents": -0.018398497253656387,
+    "credit_amount": -0.013974692672491074,
+    "job": -0.013393758563324809,
+    "existing_credits": -0.0078097134828567505,
+    "other_debtors": -0.007027266314253211,
+    "foreign_worker": 0.0
+  },
+  "unit": "log_odds"
+}
